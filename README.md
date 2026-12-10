@@ -77,14 +77,19 @@ Para la lectura «tdd-bdd-sdd» no había enlace; el resumen indica en qué se b
 ### Skill `mapa-mental-drawio`
 
 El mapa de la Parte 2 se generó con un skill propio, definido en [`.claude/skills/mapa-mental-drawio/`](.claude/skills/mapa-mental-drawio/SKILL.md).
-Convierte un esquema markdown (`#` título, `##` ramas, `-` puntos) en un mapa mental horizontal de draw.io:
+Convierte un esquema markdown (`#` título, `##` ramas, `-` puntos, sangría para sub-puntos) en un mapa mental de draw.io:
 
 ```bash
 python3 .claude/skills/mapa-mental-drawio/generar.py \
-  MapaMental_3_TDD-BDD-SDD_vs_AIDLC.md MapaMental_3_TDD-BDD-SDD_vs_AIDLC.drawio morado
+  MapaMental_3_TDD-BDD-SDD_vs_AIDLC.md MapaMental_3_TDD-BDD-SDD_vs_AIDLC.drawio
 ```
 
-Paletas disponibles: `azul`, `verde`, `morado`, `naranja`. Las alturas de las cajas son estimadas y se pueden ajustar a mano en draw.io.
+| Estilo | Descripción |
+|--------|-------------|
+| `arbol` (por defecto) | Raíz a la izquierda y ramas hacia la derecha de arriba a abajo; un color por rama y conectores curvos |
+| `columnas` | Título arriba y una columna por rama (estilo de los mapas 1 y 2), con `--paleta azul\|verde\|morado\|naranja` |
+
+Las alturas de las cajas son estimadas y se pueden ajustar a mano en draw.io.
 
 ## Recursos
 

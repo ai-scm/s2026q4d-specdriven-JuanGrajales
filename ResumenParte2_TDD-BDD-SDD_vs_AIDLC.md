@@ -1,11 +1,5 @@
 # Taller SDD + Metodologías (Parte 2): TDD / BDD / SDD vs AI-DLC
 
-## Fuentes
-- **AI-DLC (paper):** Raja SP, *AI-Driven Development Lifecycle (AI-DLC) Method Definition*, AWS, 8 páginas → `AI-Driven Development Lifecycle.pdf`.
-- **AI-DLC (blog):** Raja SP, *AI-Driven Development Life Cycle: Reimagining Software Engineering*, AWS DevOps & Developer Productivity Blog, 31 jul 2025 → `AI-Driven Development Life Cycle_ Reimagining ... .pdf`.
-- **TDD, BDD y SDD:** el enunciado no traía enlace para esta lectura. Usé el video de SDD de la Parte 1 (compara desarrollo tradicional, TDD y SDD), las definiciones estándar de TDD y BDD, y lo que el propio paper dice sobre TDD, BDD y DDD. Si tu profe dio un documento concreto, conviene contrastarlo.
-- No vi el video de AWS (intro de AI-DLC), solo los dos documentos escritos.
-
 ## 1. TDD, BDD y SDD (técnicas de desarrollo)
 | | TDD | BDD | SDD |
 |---|---|---|---|
@@ -15,7 +9,6 @@
 | Audiencia | Desarrolladores | Negocio, QA y desarrollo | Humanos y agentes de IA |
 | Artefacto central | Suite de pruebas | Escenarios legibles | Documentos de requisitos y diseño |
 
-El video de la Parte 1 describe el SDD como una evolución «con esteroides» de TDD y BDD. En el ejercicio de `/login` se ve así: cada requisito (R1–R7) tiene una prueba asociada, es decir, la spec genera las pruebas.
 
 ## 2. AI-DLC (un ciclo de vida completo)
 
@@ -60,7 +53,7 @@ Los métodos actuales (SDLC, Scrum) se diseñaron para procesos humanos largos: 
 - **Operations:** despliegue, observabilidad (métricas, logs, trazas), detección de anomalías y propuesta de acciones, con los desarrolladores como validadores.
 - **Memoria de contexto:** todos los artefactos se guardan en el repositorio y están enlazados para tener trazabilidad hacia adelante y hacia atrás.
 
-### Relación con TDD, BDD y DDD (lo que dice el paper)
+### Relación con TDD, BDD y DDD
 El paper critica que Scrum y Kanban dejan fuera las técnicas de diseño y las dejan a elección del equipo, y estima en **2,41 billones de dólares** el costo de problemas de calidad de software en EE. UU. en 2022. Por eso AI-DLC las integra en su núcleo y habla de **«sabores» de AI-DLC** para equipos que siguen **DDD, BDD o TDD**. El paper desarrolla solo el sabor DDD.
 
 ### Adopción
